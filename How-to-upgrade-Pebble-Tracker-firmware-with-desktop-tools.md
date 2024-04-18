@@ -1,0 +1,1 @@
+Please refer [here](https://docs.iotex.io/dev-toolkit/web3-smart-devices/pebble-tracker/firmware-update)
