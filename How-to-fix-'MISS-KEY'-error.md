@@ -1,0 +1,1 @@
+1. Pebble Tracker turns on and goes to the 'Pebble About' menu. How to access the About Pebble menu, please refer [here](https://github.com/iotexproject/pebble-apps/wiki/How-to-read-Pebble-Tracker's-public-key,SN,IMEI-via-desktop-tool%3F)
