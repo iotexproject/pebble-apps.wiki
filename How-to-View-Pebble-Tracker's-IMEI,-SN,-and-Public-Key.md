@@ -1,0 +1,2 @@
+Go to the startup menu, and then go to 'About Pebble' menu to check SN,IMEI,SN.
+[See here for how to access the startup menu](https://github.com/iotexproject/pebble-apps/wiki/How-to-get-Pebble-Tracker-into-the-startup-menu)
