@@ -6,7 +6,9 @@
 
 4. Wait until 'Completed' is displayed on the Pebble Tracker screen to indicate a successful repair.
 
-5. Click "Get Pebble Pubkey" button to read IMEI, SN and PUBKEY. Then feedback the read information to our engineer
+5. Refer [here](https://github.com/iotexproject/pebble-apps/wiki/How-to-upgrade-Pebble-Tracker-firmware-with-desktop-tools) to upgrade pebble firmware to riverrock v1.0.15 or newer.
+
+6. Refer [here](https://github.com/iotexproject/pebble-apps/wiki/How-to-read-Pebble-Tracker's-public-key,SN,IMEI-via-desktop-tool%3F) to read SN,IMEI,PUBKEY. Then feedback the read information to our engineer
 
 6. After adding this information to the portal, the device is ready for registration
 
